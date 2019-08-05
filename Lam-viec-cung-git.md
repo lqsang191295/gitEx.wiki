@@ -9,5 +9,5 @@ Tach code dang sua vao branch khac"
 ### Merge master vao branch khac
 
 + git fetch origin master
-+ git merge origin/master --no--ff
++ git merge origin/master --no-ff
 + git commit
