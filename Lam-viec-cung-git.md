@@ -5,3 +5,9 @@ Tach code dang sua vao branch khac"
 + git fetch && git checkout ASM-92 (checkout qua branch khac).
 + git stash list (check list)
 + git stash apply stash@{0} (Apply vao trong branch moi)
+
+### Merge master vao branch khac
+
++ git fetch origin master
++ git merge origin/master --no--ff
++ git commit
