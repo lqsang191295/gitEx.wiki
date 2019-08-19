@@ -11,3 +11,4 @@ Tach code dang sua vao branch khac"
 + git fetch origin master
 + git merge origin/master --no-ff
 + git commit
++ git push
