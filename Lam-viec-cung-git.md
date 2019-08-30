@@ -12,3 +12,6 @@ Tach code dang sua vao branch khac"
 + git merge origin/master --no-ff
 + git commit
 + git push
+
+### Fix loi trong Webstome
+ eslint ./src/configs/resources.js  --fix
