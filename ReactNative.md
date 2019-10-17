@@ -22,3 +22,10 @@ Actual react-native 0.57 contract states the following enums:
      */
     returnKeyType?: ReturnKeyTypeOptions;
 
+
+**************************
+
+if anyone has this problem, setting autoCorrect=false and keyboardType="visible-password" hides the suggestions in android
+
+**************************
+
