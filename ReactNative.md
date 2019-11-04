@@ -29,3 +29,15 @@ if anyone has this problem, setting autoCorrect=false and keyboardType="visible-
 
 **************************
 
+{ fontWeight: '100' }, // Thin
+{ fontWeight: '200' }, // Ultra Light
+{ fontWeight: '300' }, // Light
+{ fontWeight: '400' }, // Regular
+{ fontWeight: '500' }, // Medium
+{ fontWeight: '600' }, // Semibold
+{ fontWeight: '700' }, // Bold
+{ fontWeight: '800' }, // Heavy
+{ fontWeight: '900' }, // Black
+
+
+
