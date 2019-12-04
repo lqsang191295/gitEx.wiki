@@ -39,5 +39,7 @@ if anyone has this problem, setting autoCorrect=false and keyboardType="visible-
 { fontWeight: '800' }, // Heavy
 { fontWeight: '900' }, // Black
 
+**************************
+
 
 
